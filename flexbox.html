@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MI TAREA JIJI</title>
+  <style>
+    /* RESETEO BÁSICO */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      font-family: sans-serif;
+      background-color: #f0f2f5;
+    }
+
+    /* CABECERA (Extremo izquierdo y derecho) */
+    .header-principal {
+      display: flex;
+      justify-content: space-between; 
+      align-items: center;           
+      padding: 20px 40px;            
+      background-color: #f8f9fa;      
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .logo img {
+      width: 150px;
+      height: auto;
+      display: block;
+    }
+
+    .menu-externo {
+      list-style: none;              
+      display: flex;                  
+      gap: 100px;                      
+    }
+
+    .menu-externo a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    .menu-externo a:hover {
+      color: #007bff;                
+    }
+
+    .seccion-tarjetas {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;     
+      justify-content: center;
+      align-content: center; 
+      align-items: center;    
+      gap: 20px;              
+      padding: 40px 20px;    
+    }
+
+    .tarjeta {
+      background-color: #ffffff;
+      border-radius: 10px;   
+      width: 300px;         
+      overflow: hidden;       
+      transition: transform 0.3s; 
+    }
+
+    .tarjeta img {
+      width: 100%;          
+      height: 200px;       
+      object-fit: cover;   
+    }
+
+    .tarjeta-contenido {
+      padding: 20px;
+    }
+
+    .tarjeta-contenido h3 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .tarjeta-contenido p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header-principal">
+    <div class="logo">
+      <img src="https://media.tenor.com/TMLUsn9CASAAAAAe/beedrill-string-shot-beedrill.png" alt="Logo de Beedrill">
+    </div>
+    <nav>
+      <ul class="menu-externo">
+        <li><a href="https://www.wikidex.net/wiki/Pok%C3%A9mon_Colosseum" target="_blank" rel="noopener">Wikidex</a></li>
+        <li><a href="https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Colosseum" target="_blank" rel="noopener">Bulbapedia</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Pok%C3%A9mon_Colosseum" target="_blank" rel="noopener">Wikipedia</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="seccion-tarjetas">
+
+    <div class="tarjeta">
+      <img src="https://pbs.twimg.com/media/E8MaxfzXMAAil34.jpg" alt="Gengar">
+      <div class="tarjeta-contenido">
+        <h3>Gengar</h3>
+        <p>Un infeliz (lo quiero mucho)</p>
+      </div>
+    </div>
+
+    <div class="tarjeta">
+      <img src="https://pbs.twimg.com/media/FthUPzEXwAErofL.jpg" alt="Electrode">
+      <div class="tarjeta-contenido">
+        <h3>Electrode</h3>
+        <p>Exploto</p>
+      </div>  
+    </div>
+
+    <div class="tarjeta">
+      <img src="https://pbs.twimg.com/media/DSeRHfMW0AU6K2g.jpg" alt="Golbat">
+      <div class="tarjeta-contenido">
+        <h3>Golbat</h3>
+        <p>YO</p>
+      </div>
+    </div>
+
+    <div class="tarjeta">
+      <img src="https://tasvideos.org/media/3160M.png.jpg" alt="Mr. Mime">
+      <div class="tarjeta-contenido">
+        <h3>Mr. Mime</h3>
+        <p>Yo en mate</p>
+      </div>
+    </div>
+
+    <div class="tarjeta">
+      <img src="https://i.redd.it/8o7lmx50bac61.png" alt="Crobat">
+      <div class="tarjeta-contenido">
+        <h3>Crobat</h3>
+        <p>Hamborguesa</p>
+      </div>
+    </div>
+
+    <div class="tarjeta">
+      <img src="https://mybrainongames.files.wordpress.com/2014/01/pokemon-colosseum-feraligatr.jpg" alt="Feraligatr">
+      <div class="tarjeta-contenido">
+        <h3>Feraligatr</h3>
+        <p>QUE BOCOTA</p>
+      </div>
+    </div>
+
+  </main>
+
+</body>
+</html>
